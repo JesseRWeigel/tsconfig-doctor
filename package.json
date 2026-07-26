@@ -1,0 +1,13 @@
+{
+  "name": "tsconfig-doctor",
+  "version": "0.1.0",
+  "description": "Measure what each TypeScript strictness flag would actually cost you",
+  "bin": { "tsconfig-doctor": "bin/tsconfig-doctor.js" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "verify": "bash scripts/verify.sh"
+  },
+  "engines": { "node": ">=20.11" },
+  "license": "MIT",
+  "devDependencies": { "typescript": "^5.9.0" }
+}
